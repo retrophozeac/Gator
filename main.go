@@ -46,6 +46,7 @@ func main() {
 	commands.register("follow", middlewareLoggedIn(handlerAddFollowFeed))
 	commands.register("following", middlewareLoggedIn(handlerGetFollowFeedForUser))
 	commands.register("unfollow", middlewareLoggedIn(handlerDeleteFollowFeed))
+	commands.register("browse", middlewareLoggedIn(handlerBrowse))
 	args := os.Args
 	if len(args) < 2 {
 		fmt.Printf("missing arguments")
